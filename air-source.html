@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Indian air quality</title><style>body{font:16px system-ui;background:#f3ede3;color:#292622;max-width:960px;margin:auto;padding:24px}a,button,select{color:#292622;padding:10px}a:focus,button:focus,select:focus{outline:3px solid #805b38}pre{white-space:pre-wrap;background:white;padding:20px} .bar{background:#80664c;height:20px;border-radius:4px} .line{display:grid;grid-template-columns:180px 1fr 85px;gap:10px;margin:8px 0;align-items:center}section{background:#fff;padding:20px;border-radius:12px;margin:20px 0}a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;border:2px solid #514437;border-radius:8px;text-decoration:none;font-weight:650;margin:4px}a[href="index.html"]{background:#b42318;color:white;border-color:#b42318}a:hover{box-shadow:0 0 0 2px #bba68b}select{min-height:44px;border:2px solid #514437;border-radius:6px} @media(max-width:520px){.line{grid-template-columns:100px 1fr 55px;font-size:13px}} .return-nav{position:sticky;top:0;z-index:10;background:#f3ede3;padding:8px 0;display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid #bba68b}.return-nav a{margin:0}.return-nav .back-project{background:#b42318;color:white;border-color:#b42318}</style><body><nav class="return-nav" aria-label="Project navigation"><a class="back-project" href="index.html#project-air">← Back to Project</a><a href="index.html#work">All Projects</a><a href="index.html#home">Portfolio Home</a><a href="air-demo.html">← Back to Application</a></nav><h1>Indian air quality</h1><p>New reconstruction using uploaded Indian dataset; not original project results.</p><p>29,531 daily records. Next-day AQI model: MAE 20.74, RMSE 42.54, R² 0.737; persistence baseline MAE 19.25. Train 19,987; test 4,334. Chart: mean observed AQI by city, not predictions.</p><a href="https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india">Dataset source</a> <a download href="air-data.csv">Download Dataset</a> <a download href="air-analysis.py">Download code</a><pre>import pandas as pd
+from sklearn.ensemble import RandomForestRegressor
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+
+df = pd.read_csv(&#x27;air-data.csv&#x27;, parse_dates=[&#x27;Date&#x27;]).sort_values([&#x27;City&#x27;,&#x27;Date&#x27;])
+g = df.groupby(&#x27;City&#x27;)
+df[&#x27;target&#x27;] = g.AQI.shift(-1)
+df[&#x27;target_date&#x27;] = g.Date.shift(-1)
+df = df[(df.target_date-df.Date).dt.days.eq(1)].dropna(subset=[&#x27;AQI&#x27;,&#x27;target&#x27;])
+features = [&#x27;AQI&#x27;]
+train = df[df.target_date &lt; &#x27;2020-01-01&#x27;]
+test = df[df.Date &gt;= &#x27;2020-01-01&#x27;]
+model = RandomForestRegressor(n_estimators=80, max_depth=10, random_state=42, n_jobs=2)
+model.fit(train[features], train.target)
+pred = model.predict(test[features])
+print(&#x27;MAE&#x27;, mean_absolute_error(test.target,pred))
+print(&#x27;RMSE&#x27;, mean_squared_error(test.target,pred)**0.5)
+print(&#x27;R2&#x27;, r2_score(test.target,pred))
+print(&#x27;Persistence MAE&#x27;, mean_absolute_error(test.target,test.AQI))
+</pre><p><a href="air-demo.js" download>Download actual application JavaScript</a></p></body></html>

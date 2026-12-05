@@ -1,0 +1,101 @@
+Firm,Year,Status,Debt_to_Equity,Current_Ratio,ROA,Net_Profit_Margin,GDP_Growth,Inflation,Interest_Rate
+DHFL,2015,Bankrupt,3.2,0.8,-2,-2.5,7.5,5.9,6.75
+DHFL,2016,Bankrupt,2.0,0.95,0,-8.5,7.1,4.9,6.5
+DHFL,2017,Bankrupt,2.45,1.05,-4,-8.5,6.8,3.3,6.0
+DHFL,2018,Bankrupt,2.75,0.85,-4,-2.5,5.5,4.0,5.5
+DHFL,2019,Bankrupt,2.15,0.85,0,-7.0,4.0,3.5,4.9
+RCom,2015,Bankrupt,2.3,1.1,0,-2.5,7.5,5.9,6.75
+RCom,2016,Bankrupt,2.9,1.05,0,0.5,7.1,4.9,6.5
+RCom,2017,Bankrupt,2.75,1.05,2,2.0,6.8,3.3,6.0
+RCom,2018,Bankrupt,2.75,1.15,3,-8.5,5.5,4.0,5.5
+RCom,2019,Bankrupt,3.05,1.2,-4,-8.5,4.0,3.5,4.9
+Jet Airways,2015,Bankrupt,3.2,1.05,2,-10.0,7.5,5.9,6.75
+Jet Airways,2016,Bankrupt,2.75,1.15,-5,3.5,7.1,4.9,6.5
+Jet Airways,2017,Bankrupt,3.05,0.8,4,0.5,6.8,3.3,6.0
+Jet Airways,2018,Bankrupt,2.0,1.25,2,2.0,5.5,4.0,5.5
+Jet Airways,2019,Bankrupt,3.35,1.15,3,-1.0,4.0,3.5,4.9
+Kingfisher Airlines,2015,Bankrupt,2.75,1.2,0,-2.5,7.5,5.9,6.75
+Kingfisher Airlines,2016,Bankrupt,3.2,1.05,0,3.5,7.1,4.9,6.5
+Kingfisher Airlines,2017,Bankrupt,2.75,1.05,4,0.5,6.8,3.3,6.0
+Kingfisher Airlines,2018,Bankrupt,2.75,1.25,2,3.5,5.5,4.0,5.5
+Kingfisher Airlines,2019,Bankrupt,3.35,1.15,4,-7.0,4.0,3.5,4.9
+Essar Steel,2015,Bankrupt,2.15,1.25,1,-2.5,7.5,5.9,6.75
+Essar Steel,2016,Bankrupt,3.35,1.1,0,-8.5,7.1,4.9,6.5
+Essar Steel,2017,Bankrupt,2.9,1.05,-4,-2.5,6.8,3.3,6.0
+Essar Steel,2018,Bankrupt,2.75,0.85,0,0.5,5.5,4.0,5.5
+Essar Steel,2019,Bankrupt,2.15,1.05,2,-7.0,4.0,3.5,4.9
+Bhushan Steel,2015,Bankrupt,2.15,0.8,0,-2.5,7.5,5.9,6.75
+Bhushan Steel,2016,Bankrupt,2.0,1.05,0,-8.5,7.1,4.9,6.5
+Bhushan Steel,2017,Bankrupt,2.75,1.05,-4,-4.0,6.8,3.3,6.0
+Bhushan Steel,2018,Bankrupt,2.75,0.85,-1,-5.5,5.5,4.0,5.5
+Bhushan Steel,2019,Bankrupt,2.15,1.0,-2,0.5,4.0,3.5,4.9
+Amtek Auto,2015,Bankrupt,2.45,0.8,1,-5.5,7.5,5.9,6.75
+Amtek Auto,2016,Bankrupt,2.0,1.1,-2,-5.5,7.1,4.9,6.5
+Amtek Auto,2017,Bankrupt,2.9,0.95,-2,-5.5,6.8,3.3,6.0
+Amtek Auto,2018,Bankrupt,2.45,0.95,-2,-4.0,5.5,4.0,5.5
+Amtek Auto,2019,Bankrupt,2.45,0.95,-1,-1.0,4.0,3.5,4.9
+Videocon,2015,Bankrupt,2.6,0.8,-5,-1.0,7.5,5.9,6.75
+Videocon,2016,Bankrupt,2.0,0.8,1,-10.0,7.1,4.9,6.5
+Videocon,2017,Bankrupt,2.0,1.1,-5,-7.0,6.8,3.3,6.0
+Videocon,2018,Bankrupt,2.9,0.8,-3,2.0,5.5,4.0,5.5
+Videocon,2019,Bankrupt,2.0,0.9,3,2.0,4.0,3.5,4.9
+Jaypee Infratech,2015,Bankrupt,2.15,0.8,0,-4.0,7.5,5.9,6.75
+Jaypee Infratech,2016,Bankrupt,2.0,1.05,-1,0.5,7.1,4.9,6.5
+Jaypee Infratech,2017,Bankrupt,2.75,1.0,2,-4.0,6.8,3.3,6.0
+Jaypee Infratech,2018,Bankrupt,2.6,1.15,-1,0.5,5.5,4.0,5.5
+Jaypee Infratech,2019,Bankrupt,3.05,1.0,2,2.0,4.0,3.5,4.9
+Lanco Infratech,2015,Bankrupt,2.3,1.0,2,-5.5,7.5,5.9,6.75
+Lanco Infratech,2016,Bankrupt,2.6,1.15,-2,-10.0,7.1,4.9,6.5
+Lanco Infratech,2017,Bankrupt,3.05,0.95,-5,-8.5,6.8,3.3,6.0
+Lanco Infratech,2018,Bankrupt,2.45,0.8,-4,-2.5,5.5,4.0,5.5
+Lanco Infratech,2019,Bankrupt,2.0,0.85,0,-2.5,4.0,3.5,4.9
+HDFC Ltd.,2015,Healthy,2.75,1.15,-5,-1.0,7.5,5.9,6.75
+HDFC Ltd.,2016,Healthy,3.05,0.8,1,-8.5,7.1,4.9,6.5
+HDFC Ltd.,2017,Healthy,2.0,1.1,-4,0.5,6.8,3.3,6.0
+HDFC Ltd.,2018,Healthy,2.9,0.85,2,-7.0,5.5,4.0,5.5
+HDFC Ltd.,2019,Healthy,2.15,1.15,-3,-7.0,4.0,3.5,4.9
+Bharti Airtel,2015,Healthy,3.05,1.05,-2,-2.5,7.5,5.9,6.75
+Bharti Airtel,2016,Healthy,2.75,0.95,0,-10.0,7.1,4.9,6.5
+Bharti Airtel,2017,Healthy,2.45,1.05,-5,-2.5,6.8,3.3,6.0
+Bharti Airtel,2018,Healthy,2.75,0.8,0,0.5,5.5,4.0,5.5
+Bharti Airtel,2019,Healthy,2.0,1.05,2,-8.5,4.0,3.5,4.9
+Indigo Airlines,2015,Healthy,2.45,1.05,3,2.0,7.5,5.9,6.75
+Indigo Airlines,2016,Healthy,2.75,1.2,3,-1.0,7.1,4.9,6.5
+Indigo Airlines,2017,Healthy,3.2,1.2,1,2.0,6.8,3.3,6.0
+Indigo Airlines,2018,Healthy,3.2,1.1,3,-4.0,5.5,4.0,5.5
+Indigo Airlines,2019,Healthy,2.9,1.2,-1,2.0,4.0,3.5,4.9
+SpiceJet,2015,Healthy,2.75,0.9,2,-1.0,7.5,5.9,6.75
+SpiceJet,2016,Healthy,2.3,1.15,1,0.5,7.1,4.9,6.5
+SpiceJet,2017,Healthy,3.05,1.1,2,-10.0,6.8,3.3,6.0
+SpiceJet,2018,Healthy,2.9,1.15,-5,-4.0,5.5,4.0,5.5
+SpiceJet,2019,Healthy,3.05,0.8,-1,0.5,4.0,3.5,4.9
+Tata Steel,2015,Healthy,3.2,1.2,-3,-7.0,7.5,5.9,6.75
+Tata Steel,2016,Healthy,3.2,0.9,-3,-2.5,7.1,4.9,6.5
+Tata Steel,2017,Healthy,2.3,0.9,0,-1.0,6.8,3.3,6.0
+Tata Steel,2018,Healthy,2.3,1.05,1,-5.5,5.5,4.0,5.5
+Tata Steel,2019,Healthy,2.75,1.1,-2,3.5,4.0,3.5,4.9
+JSW Steel,2015,Healthy,2.75,0.9,4,2.0,7.5,5.9,6.75
+JSW Steel,2016,Healthy,2.3,1.25,3,2.0,7.1,4.9,6.5
+JSW Steel,2017,Healthy,3.35,1.2,3,-7.0,6.8,3.3,6.0
+JSW Steel,2018,Healthy,3.2,1.2,-3,-8.5,5.5,4.0,5.5
+JSW Steel,2019,Healthy,3.2,0.9,-4,3.5,4.0,3.5,4.9
+Motherson Sumi,2015,Healthy,2.15,1.1,0,0.5,7.5,5.9,6.75
+Motherson Sumi,2016,Healthy,2.9,1.05,2,3.5,7.1,4.9,6.5
+Motherson Sumi,2017,Healthy,2.75,1.15,4,-2.5,6.8,3.3,6.0
+Motherson Sumi,2018,Healthy,3.05,1.25,0,3.5,5.5,4.0,5.5
+Motherson Sumi,2019,Healthy,3.35,1.05,4,-8.5,4.0,3.5,4.9
+Samsung India,2015,Healthy,3.05,1.25,-5,0.5,7.5,5.9,6.75
+Samsung India,2016,Healthy,3.35,0.8,2,-7.0,7.1,4.9,6.5
+Samsung India,2017,Healthy,2.0,1.15,-3,-10.0,6.8,3.3,6.0
+Samsung India,2018,Healthy,3.05,0.9,-5,-1.0,5.5,4.0,5.5
+Samsung India,2019,Healthy,2.3,0.8,1,2.0,4.0,3.5,4.9
+DLF Ltd.,2015,Healthy,2.3,0.8,4,0.5,7.5,5.9,6.75
+DLF Ltd.,2016,Healthy,2.0,1.25,2,0.5,7.1,4.9,6.5
+DLF Ltd.,2017,Healthy,3.35,1.15,2,-2.5,6.8,3.3,6.0
+DLF Ltd.,2018,Healthy,3.05,1.15,0,0.5,5.5,4.0,5.5
+DLF Ltd.,2019,Healthy,3.05,1.05,2,0.5,4.0,3.5,4.9
+NTPC Ltd.,2015,Healthy,2.9,1.25,0,3.5,7.5,5.9,6.75
+NTPC Ltd.,2016,Healthy,3.35,1.05,4,-5.5,7.1,4.9,6.5
+NTPC Ltd.,2017,Healthy,2.75,1.25,-2,-4.0,6.8,3.3,6.0
+NTPC Ltd.,2018,Healthy,3.35,0.95,-1,-1.0,5.5,4.0,5.5
+NTPC Ltd.,2019,Healthy,2.45,1.0,1,-2.5,4.0,3.5,4.9
